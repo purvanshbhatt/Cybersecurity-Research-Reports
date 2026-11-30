@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "it-ops",
+  "version": "1.0.0",
+  "description": "System hardening, identity and access administration, and IT ticket resolution.",
+  "author": {
+    "name": "Purvansh Bhatt"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/purvanshbhatt/Cybersecurity-Research-Reports",
+  "repository": "https://github.com/purvanshbhatt/Cybersecurity-Research-Reports",
+  "keywords": [
+    "cybersecurity",
+    "security",
+    "it",
+    "ops"
+  ]
+}

@@ -30,6 +30,10 @@ for entry in market["plugins"]:
     manifest = json.loads((plugin_dir / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
     if manifest["name"] != entry["name"]:
         errors.append(f"{entry['name']}: plugin.json name is {manifest['name']!r}")
+    # Portable manifest read by Codex and ChatGPT must agree with the Claude one.
+    portable = json.loads((plugin_dir / "plugin.json").read_text(encoding="utf-8"))
+    if (portable["name"], portable["version"]) != (manifest["name"], manifest["version"]):
+        errors.append(f"{entry['name']}: plugin.json and .claude-plugin/plugin.json disagree on name or version")
     skills = sorted((plugin_dir / "skills").glob("*/SKILL.md"))
     if not skills:
         errors.append(f"{entry['name']}: no skills")
@@ -56,6 +60,20 @@ for entry in market["plugins"]:
 for skill in ROOT.glob("plugins/*/skills/*/SKILL.md"):
     if skill.parent.name not in seen:
         errors.append(f"{skill.parent.name}: its plugin is not listed in marketplace.json")
+
+codex_market = json.loads((ROOT / ".agents/plugins/marketplace.json").read_text(encoding="utf-8"))
+if [p["name"] for p in codex_market["plugins"]] != [p["name"] for p in market["plugins"]]:
+    errors.append(".agents/plugins/marketplace.json lists different plugins than .claude-plugin/marketplace.json")
+
+# The MCP Registry rejects a server.json whose name or version does not match the npm package.
+package = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
+server = json.loads((ROOT / "server.json").read_text(encoding="utf-8"))
+if server["name"] != package["mcpName"]:
+    errors.append("server.json name must equal package.json mcpName")
+if {server["version"], server["packages"][0]["version"], package["version"]} != {package["version"]}:
+    errors.append("package.json and server.json versions must match")
+if len(server["description"]) > 100:
+    errors.append("server.json description must be 100 characters or fewer")
 
 print("\n".join(errors) or f"OK: {len(seen)} skills in {len(market['plugins'])} plugins")
 sys.exit(1 if errors else 0)

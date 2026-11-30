@@ -65,6 +65,38 @@ cd Cybersecurity-Research-Reports
 
 Add `--project` to install into the current project instead (`.agents/skills` or `.claude/skills`), which Antigravity also reads per workspace. Re-run the installer to update. It never overwrites a skill it did not install.
 
+### Codex and the ChatGPT desktop app (as plugins)
+
+```bash
+codex plugin marketplace add purvanshbhatt/Cybersecurity-Research-Reports
+```
+
+Then install the plugins you want from the Plugins Directory.
+
+### Skills CLI (Cursor, Windsurf, Copilot and 70+ other agents)
+
+```bash
+npx skills add purvanshbhatt/Cybersecurity-Research-Reports
+```
+
+### Any MCP client (Claude Desktop, Cursor, VS Code, Windsurf, Zed)
+
+The [`cybersec-skills`](https://www.npmjs.com/package/cybersec-skills) npm package is a zero-dependency MCP server. It exposes every skill as a prompt and as two tools: `list_skills` and `get_skill`.
+
+```json
+{
+  "mcpServers": {
+    "cybersec-skills": { "command": "npx", "args": ["-y", "cybersec-skills"] }
+  }
+}
+```
+
+Or from a shell: `claude mcp add cybersec-skills -- npx -y cybersec-skills`, or `codex mcp add cybersec-skills -- npx -y cybersec-skills`.
+
+### ChatGPT
+
+On plans with Skills, open **Skills → Add → Upload from your computer** and upload a skill folder from `plugins/<plugin>/skills/`. On other plans, paste a `SKILL.md` into a Project's instructions.
+
 ### Any other agent or LLM app
 
 Each skill is plain Markdown. Load `plugins/<plugin>/skills/<skill>/SKILL.md` into the system prompt, or retrieve it as context when a task matches the skill's `description`.
@@ -91,9 +123,11 @@ The offensive skills are for **authorized** testing only. Each one makes the age
 Add `plugins/<plugin>/skills/<skill-id>/SKILL.md` with YAML frontmatter: a `name` matching the folder and a `description` saying what the skill does and when to use it. Then run:
 
 ```bash
-python3 scripts/validate.py
+npm test                 # MCP server tests and scripts/validate.py
 claude plugin validate .
 ```
+
+To release, bump `version` in `package.json` and in both places in `server.json`. `npm test` fails if they differ.
 
 ---
 

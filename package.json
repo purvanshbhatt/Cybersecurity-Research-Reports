@@ -1,0 +1,41 @@
+{
+  "name": "cybersec-skills",
+  "version": "1.0.0",
+  "description": "Practitioner cybersecurity skills for AI agents (pentest, SOC, detection, DFIR, GRC, AppSec, IT ops), served over MCP.",
+  "mcpName": "io.github.purvanshbhatt/cybersec-skills",
+  "type": "module",
+  "bin": {
+    "cybersec-skills": "mcp/server.mjs"
+  },
+  "files": [
+    "mcp/server.mjs",
+    "plugins/*/skills"
+  ],
+  "scripts": {
+    "test": "node --test mcp/server.test.mjs && python3 scripts/validate.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cybersecurity",
+    "pentesting",
+    "soc",
+    "dfir",
+    "grc",
+    "appsec"
+  ],
+  "author": "Purvansh Bhatt",
+  "license": "MIT",
+  "homepage": "https://github.com/purvanshbhatt/Cybersecurity-Research-Reports#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/purvanshbhatt/Cybersecurity-Research-Reports.git"
+  },
+  "bugs": "https://github.com/purvanshbhatt/Cybersecurity-Research-Reports/issues"
+}

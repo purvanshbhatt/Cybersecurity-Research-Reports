@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "offensive-security",
+  "version": "1.0.0",
+  "description": "Authorized pentesting, web/API testing, red team ops, bug bounty, VAPT and cloud security assessment.",
+  "author": {
+    "name": "Purvansh Bhatt"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/purvanshbhatt/Cybersecurity-Research-Reports",
+  "repository": "https://github.com/purvanshbhatt/Cybersecurity-Research-Reports",
+  "keywords": [
+    "cybersecurity",
+    "security",
+    "offensive",
+    "security"
+  ]
+}

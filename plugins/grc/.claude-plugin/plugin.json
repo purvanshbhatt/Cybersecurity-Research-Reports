@@ -4,5 +4,13 @@
   "version": "1.0.0",
   "author": {
     "name": "Purvansh Bhatt"
-  }
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/purvanshbhatt/Cybersecurity-Research-Reports",
+  "repository": "https://github.com/purvanshbhatt/Cybersecurity-Research-Reports",
+  "keywords": [
+    "cybersecurity",
+    "security",
+    "grc"
+  ]
 }
