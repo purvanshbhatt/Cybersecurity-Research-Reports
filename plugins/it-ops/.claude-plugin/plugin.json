@@ -1,0 +1,8 @@
+{
+  "name": "it-ops",
+  "description": "System hardening, identity and access administration, and IT ticket resolution.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Purvansh Bhatt"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "cybersec-skills",
+  "description": "Practitioner-grade cybersecurity skills for AI agents: offensive, defensive, DFIR, GRC, AppSec and IT operations.",
+  "owner": {
+    "name": "Purvansh Bhatt"
+  },
+  "plugins": [
+    {
+      "name": "offensive-security",
+      "source": "./plugins/offensive-security",
+      "description": "Authorized pentesting, web/API testing, red team ops, bug bounty, VAPT and cloud security assessment."
+    },
+    {
+      "name": "defensive-security",
+      "source": "./plugins/defensive-security",
+      "description": "SOC alert triage, detection engineering, threat hunting, threat intelligence and purple teaming."
+    },
+    {
+      "name": "dfir",
+      "source": "./plugins/dfir",
+      "description": "Incident response, digital forensics and safe malware triage."
+    },
+    {
+      "name": "grc",
+      "source": "./plugins/grc",
+      "description": "Compliance mapping, risk assessment, policy writing, audit readiness and third-party risk."
+    },
+    {
+      "name": "appsec",
+      "source": "./plugins/appsec",
+      "description": "Secure code review, vulnerability remediation, threat modeling and supply chain security."
+    },
+    {
+      "name": "it-ops",
+      "source": "./plugins/it-ops",
+      "description": "System hardening, identity and access administration, and IT ticket resolution."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "defensive-security",
+  "description": "SOC alert triage, detection engineering, threat hunting, threat intelligence and purple teaming.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Purvansh Bhatt"
+  }
+}

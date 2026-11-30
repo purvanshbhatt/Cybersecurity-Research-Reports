@@ -1,0 +1,8 @@
+{
+  "name": "offensive-security",
+  "description": "Authorized pentesting, web/API testing, red team ops, bug bounty, VAPT and cloud security assessment.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Purvansh Bhatt"
+  }
+}
