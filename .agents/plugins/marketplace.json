@@ -1,0 +1,44 @@
+{
+  "name": "cybersec-skills",
+  "interface": {
+    "displayName": "Cybersecurity Skills"
+  },
+  "plugins": [
+    {
+      "name": "offensive-security",
+      "source": { "source": "local", "path": "./plugins/offensive-security" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Security"
+    },
+    {
+      "name": "defensive-security",
+      "source": { "source": "local", "path": "./plugins/defensive-security" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Security"
+    },
+    {
+      "name": "dfir",
+      "source": { "source": "local", "path": "./plugins/dfir" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Security"
+    },
+    {
+      "name": "grc",
+      "source": { "source": "local", "path": "./plugins/grc" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Security"
+    },
+    {
+      "name": "appsec",
+      "source": { "source": "local", "path": "./plugins/appsec" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Security"
+    },
+    {
+      "name": "it-ops",
+      "source": { "source": "local", "path": "./plugins/it-ops" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Security"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dfir",
+  "version": "1.0.0",
+  "description": "Incident response, digital forensics and safe malware triage.",
+  "author": {
+    "name": "Purvansh Bhatt"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/purvanshbhatt/Cybersecurity-Research-Reports",
+  "repository": "https://github.com/purvanshbhatt/Cybersecurity-Research-Reports",
+  "keywords": [
+    "cybersecurity",
+    "security",
+    "dfir"
+  ]
+}

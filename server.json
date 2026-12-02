@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.purvanshbhatt/cybersec-skills",
+  "title": "Cybersecurity Skills",
+  "description": "Practitioner cybersecurity skills for AI agents: pentest, SOC, DFIR, GRC, AppSec and IT ops.",
+  "repository": {
+    "url": "https://github.com/purvanshbhatt/Cybersecurity-Research-Reports",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "cybersec-skills",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
